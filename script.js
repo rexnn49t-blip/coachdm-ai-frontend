@@ -22,7 +22,7 @@ async function generateReply() {
 
   try {
 
-    const response = await fetch("https://coachdm-ai.onrender.com", {
+    const response = await fetch("https://coachdm-ai.onrender.com/generate", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
